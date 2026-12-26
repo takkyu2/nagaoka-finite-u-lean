@@ -1,0 +1,25 @@
+Output /home/kou/work/lean/nagaoka-finite-u-lean/.lake/verify-rbc3k6rs jobs=4 CPUs=[12, 13, 14, 15]
+finished inputs
+finished registry
+finished electrons
+finished build
+finished axioms
+finished interface
+finished comparator
+cmp inputs OK
+cmp registry OK
+cmp electrons OK
+cmp build OK
+cmp axioms OK
+cmp interface OK
+cmp comparator OK
+job wall_s max_individual_rss_KiB exit
+inputs 0.02 15956 0
+registry 0.29 94968 0
+electrons 1.44 17624 0
+build 101.12 1677904 0
+axioms 1.40 2488008 0
+interface 13.14 4569328 0
+comparator 48.78 510132 0
+total_wall_s=150.57 sampled_sum_rss_peak_KiB=9416632
+PASS

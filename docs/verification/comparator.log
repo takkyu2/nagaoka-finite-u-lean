@@ -1,0 +1,26 @@
+con-ron --jobs=2 --verified sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Resolving dependencies
+Building Challenge
+⚠ [3990/3992] Replayed Challenge
+warning: Challenge.lean:121:8: declaration uses `sorry`
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:143:8: declaration uses `sorry`
+warning: Challenge.lean:151:8: declaration uses `sorry`
+warning: Challenge.lean:160:8: declaration uses `sorry`
+warning: Challenge.lean:169:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:195:8: declaration uses `sorry`
+warning: Challenge.lean:204:8: declaration uses `sorry`
+warning: Challenge.lean:213:8: declaration uses `sorry`
+Build completed successfully (3992 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Hubbard.canonical_electrons, Hubbard.electronic_model, Hubbard.staggered_sign, Hubbard.spin_symmetry, Hubbard.finite_spectrum, Hubbard.highest_weight, Hubbard.finite_repulsion, Hubbard.energy_bounds, Hubbard.exclusion, Hubbard.ground_vectors, Hubbard.macroscopic_spin_drop, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (7038 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Hubbard.canonical_electrons, Hubbard.electronic_model, Hubbard.staggered_sign, Hubbard.spin_symmetry, Hubbard.finite_spectrum, Hubbard.highest_weight, Hubbard.finite_repulsion, Hubbard.energy_bounds, Hubbard.exclusion, Hubbard.ground_vectors, Hubbard.macroscopic_spin_drop, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 30065 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

@@ -1,0 +1,8 @@
+v0.4 source-based substantive-development
+targets=11 permitted_axioms=3 external_kernels=absent
+Apache-2.0 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Lean v4.36.0 con-ron v4.37.0-rc2
+pinned_packages=9 mathlib=fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+module_files=84 max_lines=224
+Challenge lines=224 bytes=10499 imports=Mathlib.Analysis.Complex.Basic,Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic,Mathlib.Data.ZMod.Basic
+proof_sorry=0 native_decide=0 challenge_placeholders=11

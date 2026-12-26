@@ -1,0 +1,18 @@
+Checked module inventory for all 81 solution modules.
+Solution checked all 1760 kernel declarations, including 1476 theorems and 272 definitions.
+Challenge model checked all 59 kernel declarations, including 6 theorems and 53 definitions.
+11 independent statement placeholders, outside the solution.
+51 model declarations match, including their definition bodies.
+Hubbard.canonical_electrons reaches 9636 declarations (58 local).
+Hubbard.electronic_model reaches 15827 declarations (97 local).
+Hubbard.staggered_sign reaches 16070 declarations (141 local).
+Hubbard.spin_symmetry reaches 16314 declarations (155 local).
+Hubbard.finite_spectrum reaches 29670 declarations (426 local).
+Hubbard.highest_weight reaches 16626 declarations (192 local).
+Hubbard.finite_repulsion reaches 30031 declarations (767 local).
+Hubbard.energy_bounds reaches 30347 declarations (951 local).
+Hubbard.exclusion reaches 30925 declarations (1343 local).
+Hubbard.ground_vectors reaches 30929 declarations (1347 local).
+Hubbard.macroscopic_spin_drop reaches 30944 declarations (1362 local).
+Verified types and dependencies for all 11 comparison targets.
+Local interface check only. No export or kernel replay.

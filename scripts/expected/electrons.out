@@ -1,0 +1,2 @@
+L=4 N=14 m=0,1 states=9080 hops=129920 deltaD(-,0,+)=11648,106624,11648
+L=8 N=62 m=8 u=3/2 support=65536 scaled_mass=100000000 Rayleigh=-10 (exact on support)

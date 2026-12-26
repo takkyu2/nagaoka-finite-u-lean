@@ -1,0 +1,302 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Macroscopic Spin Reduction from Two Holes in the Repulsive Square-Lattice Hubbard Model",
+    "description": "We prove that removing exactly two electrons from half filling in the single-orbital nearest-neighbor repulsive Hubbard model on every even periodic square torus (ℤ/Lℤ)² with L ≥ 4 reduces the total spin by a positive fraction of the system volume in every ground multiplet, uniformly across all nonnegative on-site repulsions 0 ≤ u = U/t ≤ ∞ (retaining all doubly occupied configurations at every finite u ≥ 0, and projecting directly onto zero double occupancy at the hard-constraint endpoint u = ∞). Working on the complete 2^(2 L²)-dimensional electronic Fock space with canonical anticommutation relations, zero magnetic flux, and unit positive electron hopping +1 (proved unitarily equivalent on every even torus L ≥ 4 to conventional hopping −1 via an explicit staggered involution preserving total spin and physical subspaces), write V = L², N_e = V − 2, S_max = (V − 2)/2, w = 4 sin²(π/L), and X = V/(1 + u) for finite u ≥ 0 with X = 0 at u = ∞. Let E₀ denote the lowest total energy in the fixed-charge Hilbert space (in units of the hopping amplitude t > 0), E_S the minimum energy in the total-spin Casimir sector S² = S(S + 1), and E_F = E_{S_max} the fully spin-polarized minimum. For every even L ≥ 4 and every u ∈ [0, ∞], we determine the exact polarized energy E_F = −8 + w, establish the two-sided energy separation (w + X)/32768 ≤ E_F − E₀ ≤ w + 256 X (together with the finite-u variational bounds E₀ + 8 ≤ (1 − 1/128) w and E₀ + 8 ≤ 12 w − X/8), prove that every total-spin sector with S_max − S ≤ 10⁻¹²⁰ V satisfies E_S − E₀ ≥ (w + X)/32768 (with the corresponding quadratic-form lower bound holding for arbitrary physical vectors of fixed spin S or fixed down-spin number m ≤ 10⁻¹²⁰ V), show that the exact set of nonempty nonnegative spin sectors is {S_max − m : m ∈ ℕ, 2 m + 2 ≤ V} with attainment in at least one minimizing sector, and prove that every minimizing spin sector and every nonzero ground eigenstate of definite spin S or fixed down-spin count m satisfies S_max − S > 10⁻¹²⁰ V and m > 10⁻¹²⁰ V, uniformly across all accidental degeneracies and without exchanging finite-size and strong-coupling limits. Adapting the fifty projected infinite-U modules Nagaoka/*.lean verbatim from the companion formalization nagaoka-two-holes-lean (Zenodo https://doi.org/10.5281/zenodo.25562090), this submission adds the complete full-Fock-space electronic formulation, CAR and spin-symmetry proofs, staggered hopping-sign equivalence, exact spin-sector nonemptiness via disjoint singlets, an electronic intertwining map transferring the sharp projected Pauli bound without introducing any double-occupancy Pauli estimate, a reciprocal-weight edge inequality bounding doublon-changing hops in finite-u quadratic forms, a two-strip and fixed-down-spin vertical-dimer variational construction giving extensive superexchange energy gain, and a single convex combination closing the gap uniformly for all even L ≥ 4 and all 0 ≤ u ≤ ∞. All eleven comparison targets in the Hubbard namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and have been verified locally on Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Macroscopic Spin Reduction from Two Holes in the Infinite-U Hubbard Model on the Square Torus",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "formalization",
+      "relationship": "adapts",
+      "id": "https://github.com/takkyu2/nagaoka-two-holes-lean/tree/9eece8513aefb6923fd75844b3d1456f997b5cc7",
+      "location": "Nagaoka/*.lean and scripts/Interface.lean (Zenodo: https://doi.org/10.5281/zenodo.25562090)",
+      "license": "Apache-2.0",
+      "note": "Companion Apache-2.0 formalization of the projected infinite-U problem for L ≥ 10⁵⁰. All 50 modules under Nagaoka/*.lean are included verbatim and recompiled here, and scripts/Interface.lean is adapted to the full electronic model; neither its Challenge.lean nor its Solution.lean is imported. Building on the projected polarization, spiral-descent, and sharp Pauli estimates from Nagaoka/, this repository proves from first principles in 30 new FiniteU/*.lean modules, Challenge.lean, and Solution.lean: (1) the full 2^(2 L²)-dimensional electronic Fock space, CAR, adjoint relations, occupation and interaction operators, and staggered hopping-sign equivalence on even tori (canonical_electrons, electronic_model, staggered_sign); (2) full-Fock-space SU(2) spin symmetry, attainment of E₀ and every nonempty E_S, exact classification of all occupied physical spin sectors via disjoint singlets, and highest-weight reduction (spin_symmetry, finite_spectrum, highest_weight); (3) an electronic-to-ordered-hole intertwining isometry preserving the projected block and a reciprocal-weight configuration-edge inequality yielding uniform finite-u quadratic-form lower bounds at all u ≥ 0 and all L ≥ 4 (using integrality of m = 0 below L = 10⁵⁰) without a double-occupancy Pauli estimate (finite_repulsion); (4) an explicit two-strip and vertical-dimer product trial state with fixed down spins yielding E₀ + 8 ≤ 12 w − X/8 alongside the spiral bound E₀ + 8 ≤ (1 − 1/128) w and exact polarized energy E_F = −8 + w (energy_bounds); and (5) a single convex combination closing the quantitative sector gap (w + X)/32768 and proving S_max − S > 10⁻¹²⁰ L² uniformly for every even L ≥ 4 and every 0 ≤ u ≤ ∞ (exclusion, ground_vectors, macroscopic_spin_drop)."
+    },
+    {
+      "title": "Ferromagnetism in a Narrow, Almost Half-Filled s Band",
+      "authors": [
+        "Yosuke Nagaoka"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.147.392",
+      "location": "Physical Review 147, 392–405 (1966)",
+      "note": "Background reference establishing saturated ferromagnetic ground states for a single hole in the infinite-U Hubbard model. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Instability of the Nagaoka state with more than one hole",
+      "authors": [
+        "B. Douçot",
+        "X. G. Wen"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.2719",
+      "location": "Physical Review B 40, 2719–2722 (1989)",
+      "note": "Background reference reporting instability of the fully polarized Nagaoka state with two or more holes. No theorem or bound from this paper is assumed."
+    },
+    {
+      "title": "Holes in the infinite-U Hubbard model: Instability of the Nagaoka state",
+      "authors": [
+        "Yan Fang",
+        "Andrei E. Ruckenstein",
+        "Elbio Dagotto",
+        "Stefan Schmitt-Rink"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.7406",
+      "location": "Physical Review B 40, 7406–7409 (1989)",
+      "note": "Background reference analyzing two holes with a spin flip and small-cluster ground-state spins at infinite U. No theorem or numerical result from this paper is assumed."
+    },
+    {
+      "title": "Absence of highest-spin ground states in the Hubbard model",
+      "authors": [
+        "András Sütő"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF02099289",
+      "location": "Communications in Mathematical Physics 140, 43–62 (1991), Theorem 2(iv)",
+      "note": "Background reference ruling out maximal-spin ground states for two holes on even square tori across all repulsions, without quantifying the macroscopic spin deficit. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Failure of saturated ferromagnetism for the Hubbard model with two holes",
+      "authors": [
+        "Bálint Tóth"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF00405607",
+      "location": "Letters in Mathematical Physics 22, 321–333 (1991)",
+      "note": "Background reference proving a one-spin-flip instability at U = ∞ on product graphs. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Nagaoka state in the one-band Hubbard model with two and more holes",
+      "authors": [
+        "Guang-Shan Tian"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0305-4470/24/2/023",
+      "location": "Journal of Physics A: Mathematical and General 24, 513–521 (1991)",
+      "note": "Background reference showing that E_F − E₀ vanishes in the thermodynamic limit at U = ∞ for fixed hole number. No theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/nagaoka-two-holes-lean/tree/9eece8513aefb6923fd75844b3d1456f997b5cc7",
+      "relationship": "extends",
+      "note": "Extends the infinite-U formalization (Zenodo https://doi.org/10.5281/zenodo.25562090) from projected U = ∞ and L ≥ 10⁵⁰ to the complete electronic Fock space across all repulsions 0 ≤ U/t ≤ ∞ and all even L ≥ 4, adding quantitative energy-gap and spin-drop bounds uniformly in L and u. The 50 Nagaoka/*.lean proof modules are included verbatim and recompiled here; neither Challenge.lean nor Solution.lean from that repository is imported."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "Lean 4.36.0, Mathlib v4.36.0, Lake Comparator with con-ron and the default Lean kernel on Linux.",
+        "prompting_notes": "The author supplied the physical model, target theorem statements, companion projected formalization, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron). Codex developed the finite-repulsion proofs, extended the lattice-size range to all even L ≥ 4, implemented the verification scripts, and prepared documentation."
+      }
+    ]
+  },
+  "status": {
+    "scope": "The eleven target theorems in Solution.lean, all 80 project proof modules under Nagaoka/ and FiniteU/, and all 51 named model definitions. Challenge.lean is an independent statement file with one intentional sorry per target; those eleven comparison placeholders are excluded from the proof sorry counts, and no solution module imports Challenge.lean.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Hubbard.canonical_electrons",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.electronic_model",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.staggered_sign",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.spin_symmetry",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.finite_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.highest_weight",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.finite_repulsion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.energy_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.exclusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.ground_vectors",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Hubbard.macroscopic_spin_drop",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Scope and parameter conventions: periodic square tori (ℤ/Lℤ)² with L ≥ 4 (even L required in staggered_sign, energy_bounds, exclusion, ground_vectors, and macroscopic_spin_drop; L = 2 is excluded because opposite nearest-neighbor shifts coincide), exactly two holes (N_e = L² − 2), zero magnetic flux, and bare nearest-neighbor electron hopping +1 (proved unitarily equivalent to conventional hopping −1 on every even torus L ≥ 4 by staggered_sign, preserving physical subspaces, norms, and total spin). The parameter u : Option ℝ encodes finite on-site repulsion u = some v (v ≥ 0, retaining all doubly occupied configurations, with u.getD 0 = v and X = L²/(1 + v)) and the projected hard-constraint endpoint u = none (imposing D = 0 directly in each finite box, with u.getD 0 = 0 and X = 0). Totalization details: (1) pair f g = ∑_c Re(f(c) conj(g(c))) is the real part of the Hermitian inner product; because all operators are ℂ-linear, adjunction under pair is equivalent to complex Hermitian adjunction, and energy u f = pair (H L u f) f equals the exact quadratic form ⟨f, H_u f⟩. (2) Sz L is defined globally as the diagonal operator S_max − |B(c)|, which electronic_model proves agrees with (1/2) ∑_x (n_{x,↑} − n_{x,↓}) on every Physical u vector; outside Physical u it serves only as a commuting diagonal extension, while casimir L = lower L * raise L + Sz L * (Sz L + 1) commutes with H L u throughout Fock space and obeys the exact SU(2) algebra on Physical u. (3) Spin S f and ES L u S are defined for every real S ∈ ℝ via the eigenvalue S(S + 1); physical total spins correspond to the nonnegative root S ≥ 0 (characterized completely in finite_spectrum). For the negative root −S − 1 < 0, S_max − (−S − 1) > S_max > 10⁻¹²⁰ L², while S_max − S ≤ 10⁻¹²⁰ L² automatically implies S > 0 for L ≥ 4. On empty spin sectors, Lean's real infimum Real.sInf ∅ equals 0; because E₀ < −4 < 0 for every L ≥ 4 and u ≥ 0, empty sectors never attain E₀ and trivially satisfy the lower bound in macroscopic_spin_drop. (4) In finite_repulsion and exclusion, the quadratic-form bounds are written homogeneously in mass f and therefore hold trivially at f = 0 without normalization. (5) The auxiliary script scripts/electrons.py performs exact integer checks outside comparator.json and supplies no input to any Lean proof. Outside scope: the unconstrained first excitation gap above E₀, whether the ground state is a spin singlet (S = 0), the exact limiting spin density, optimality of constants (such as 10⁻¹²⁰ and 1/32768), binding energies across different electron numbers, higher dimensions, arbitrary hole counts, positive hole densities, and finite temperature."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on x86-64 Linux via VERIFY_JOBS=4 scripts/verify.sh (clean build of Challenge and Solution, axiom checks, full 1,760-declaration and 51-definition interface audit, exact integer occupation checks, PalomarSubmission static validation, and sandboxed Lake Comparator dual-kernel verification with Lean's default kernel and con-ron --jobs=2 --verified). Subsequent standalone packaging refined documentation, metadata, and the preflight workflow while leaving all 84 Lean source files and build scripts byte-for-byte unchanged. These checks constitute a local self-assessment and do not constitute hosted CI execution, registry acceptance, or independent peer review. See docs/Verification.md for details."
+  },
+  "alignment": {
+    "targets": [
+      "Hubbard.canonical_electrons",
+      "Hubbard.electronic_model",
+      "Hubbard.staggered_sign",
+      "Hubbard.spin_symmetry",
+      "Hubbard.finite_spectrum",
+      "Hubbard.highest_weight",
+      "Hubbard.finite_repulsion",
+      "Hubbard.energy_bounds",
+      "Hubbard.exclusion",
+      "Hubbard.ground_vectors",
+      "Hubbard.macroscopic_spin_drop"
+    ]
+  }
+}

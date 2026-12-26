@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Hubbard.canonical_electrons",
+    "Hubbard.electronic_model",
+    "Hubbard.staggered_sign",
+    "Hubbard.spin_symmetry",
+    "Hubbard.finite_spectrum",
+    "Hubbard.highest_weight",
+    "Hubbard.finite_repulsion",
+    "Hubbard.energy_bounds",
+    "Hubbard.exclusion",
+    "Hubbard.ground_vectors",
+    "Hubbard.macroscopic_spin_drop"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

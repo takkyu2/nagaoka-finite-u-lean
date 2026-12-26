@@ -1,0 +1,19 @@
+2026-12-26T01:34:21.907120+00:00
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+bubblewrap 0.12.0
+Python 3.12.3
+PyYAML 6.0.1
+LEAN_NUM_THREADS=1
+LEAN_IMPORT_WORKERS=1
+OMP_NUM_THREADS=1
+MKL_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+PYTHONHASHSEED=0
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de /opt/palomar/bin/con-ron
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a /opt/palomar/bin/bwrap
+ec6dd967f0c48435dbf2f5ae7d84920f21051751250f0169c9e6f925f5cddfe1 /opt/palomar/PalomarSubmission/checker-revisions.json
+fd40347e4b586e7c42233b35f11efb006d25033b9a7ded9565719edf7aa98354 /opt/palomar/PalomarSubmission/toolchains.json
+971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d /opt/palomar/PalomarSubmission/scripts/source_requirements.py
+264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3 /opt/palomar/PalomarSubmission/scripts/submission_contract.py
+5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e /opt/palomar/PalomarSubmission/scripts/verify_submission.py
